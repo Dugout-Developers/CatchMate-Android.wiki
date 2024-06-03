@@ -1,0 +1,12 @@
+## Github Commit Convention
+- feat: 기능 구현
+- fix: 코드 수정
+- refactor: 리팩토링
+- ui: UI 디자인 변경
+- test: 테스트 코드
+- chore: 설정(빌드, 패키지 관련)
+- init: 프로젝트 초기 생성
+- rename: 파일 혹은 폴더명 수정
+- remove: 파일 삭제
+- docs: 문서 수정
+- deploy: 배포
